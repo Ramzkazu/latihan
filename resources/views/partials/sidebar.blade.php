@@ -21,7 +21,7 @@
     <hr class="sidebar-divider">
     <div class="sidebar-heading">Data Master</div>
 
-    Menu: Program Studi
+    {{-- Menu: Program Studi --}}
     <li class="nav-item {{ request()->routeIs('prodi.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('prodi.index') }}">
             <i class="fas fa-fw fa-university"></i>
@@ -29,7 +29,7 @@
         </a>
     </li>
 
-    Menu: Mahasiswa
+    {{-- Menu: Mahasiswa --}}
     <li class="nav-item {{ request()->routeIs('mahasiswa.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('mahasiswa.index') }}">
             <i class="fas fa-fw fa-users"></i>
@@ -40,7 +40,7 @@
     <hr class="sidebar-divider">
     <div class="sidebar-heading">Akademik</div>
 
-    Menu: Nilai
+    {{-- Menu: Nilai --}}
     <li class="nav-item {{ request()->routeIs('nilai.*') ? 'active' : '' }}">
         <a class="nav-link" href="{{ route('nilai.index') }}">
             <i class="fas fa-fw fa-chart-bar"></i>

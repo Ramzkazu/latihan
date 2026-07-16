@@ -13,11 +13,11 @@ class UserSeeder extends Seeder
     {
         User::create([
             'name'     => 'Administrator',
-            'email'    => 'admin@simahaswa.com',
+            'email'    => 'admin1234@gmail.com',
             'password' => Hash::make('admin123'), // WAJIB di-hash!
         ]);
 
         $this->command->info('UserSeeder: Akun admin berhasil dibuat.');
-        $this->command->info('Login: admin@simahaswa.com | admin123');
+        $this->command->info('Login: admin1234@gmail.com | admin123');
     }
 }
